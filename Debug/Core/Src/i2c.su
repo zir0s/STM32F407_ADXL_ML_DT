@@ -1,0 +1,7 @@
+../Core/Src/i2c.c:6:12:wait_flag	24	static
+../Core/Src/i2c.c:18:12:wait_bus_free	16	static
+../Core/Src/i2c.c:26:13:clear_errors	4	static
+../Core/Src/i2c.c:32:6:I2C1_init	4	static
+../Core/Src/i2c.c:130:5:I2C1_burstRead	32	static
+../Core/Src/i2c.c:215:5:I2C1_burstWrite	24	static
+../Core/Src/i2c.c:247:5:I2C1_byteRead	16	static

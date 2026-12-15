@@ -1,0 +1,7 @@
+../Core/Src/i2c.c:6:12:wait_flag	4
+../Core/Src/i2c.c:18:12:wait_bus_free	3
+../Core/Src/i2c.c:26:13:clear_errors	1
+../Core/Src/i2c.c:32:6:I2C1_init	1
+../Core/Src/i2c.c:130:5:I2C1_burstRead	12
+../Core/Src/i2c.c:215:5:I2C1_burstWrite	10
+../Core/Src/i2c.c:247:5:I2C1_byteRead	1

@@ -1,0 +1,4 @@
+../Core/Src/adxl345.c:7:5:adxl_read_register	1
+../Core/Src/adxl345.c:44:5:adxl_init	7
+../Core/Src/adxl345.c:88:5:adxl_data_ready	2
+../Core/Src/adxl345.c:101:5:adxl_read_xyz	5

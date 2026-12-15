@@ -1,0 +1,13 @@
+../Core/Src/main.c:72:13:UART2_Init	4	static
+../Core/Src/main.c:101:5:__io_putchar	16	static
+../Core/Src/main.c:121:13:LED_Init	4	static
+../Core/Src/main.c:140:13:Update_LED	16	static
+../Core/Src/main.c:162:13:Print_ADXL345_Configuration	16	static
+../Core/Src/main.c:191:12:Read_ADXL345_XYZ	32	static
+../Core/Src/main.c:231:13:Recover_I2C	16	static,ignoring_inline_asm
+../Core/Src/main.c:252:12:Validate_ADXL345_Data	16	static
+../Core/Src/main.c:280:14:Apply_HPF	24	static
+../Core/Src/main.c:310:12:Detect_Anomaly	24	static
+../Core/Src/main.c:340:12:Process_Vibration_Sample	96	static
+../Core/Src/main.c:461:13:Send_Status_UART	40	static
+../Core/Src/main.c:497:5:main	64	static,ignoring_inline_asm
